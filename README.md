@@ -24,3 +24,5 @@
 
 - HTML5 Canvas
 - 纯 JavaScript（无框架）
+
+Tau PR test 2
